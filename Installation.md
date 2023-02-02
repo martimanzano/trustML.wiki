@@ -1,5 +1,3 @@
-# Installation
-
 _trustAI_ has been tested on Python 3.8. As _trustAI_ utilises external packages for its included metrics' assessment, these dependencies must be also installed.
 
 The _trustAI_ wheels are readily available on PyPI, it is a pure Python package. Therefore, _trustAI_ can be installed with the command:
