@@ -1,5 +1,4 @@
 <p align="center"><img src="https://user-images.githubusercontent.com/7520973/216668027-e968c4a8-a7e4-486a-8347-c4d2ae637ab1.png"></p>
-
 _trustAI_ is a modular and extensible package to support the definition, assessment and monitoring of custom-built trustworthiness indicators for AI models. TrustAI allows data scientists to define trustworthiness indicators by selecting a set of metrics from a catalog of trustworthy-related metrics and grouping them into higher-level metric aggregations.
 
 _trustAI_ also provides different assessment methods to compute and monitor the indicators previously defined. trustAI enables and supports the development of trustworthy AI models, aiming to provide assistance not only during their construction phase, but also in production environments, as a mechanism to continuously monitor such trust and enable mitigation activities when required.
